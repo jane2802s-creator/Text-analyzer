@@ -1,0 +1,41 @@
+[
+  {
+    "student_name": "Тестовый студент",
+    "target_author": "Хемингуэй",
+    "similarity": 92.8,
+    "key_features": "использование прилагательных, сложность лексики",
+    "datetime": "2025-09-18 12:13:57",
+    "metrics": {
+      "asl": 4.1,
+      "verb_rate": 31.9,
+      "adj_rate": 7.2,
+      "complex_rate": 4.3
+    }
+  },
+  {
+    "student_name": "Евгения",
+    "target_author": "Достоевский",
+    "similarity": 83.0,
+    "key_features": "использование прилагательных",
+    "datetime": "2025-09-18 15:54:16",
+    "metrics": {
+      "asl": 26.1,
+      "verb_rate": 31.5,
+      "adj_rate": 11.5,
+      "complex_rate": 50.2
+    }
+  },
+  {
+    "student_name": "Евгения",
+    "target_author": "Достоевский",
+    "similarity": 83.0,
+    "key_features": "использование прилагательных",
+    "datetime": "2025-09-19 07:14:26",
+    "metrics": {
+      "asl": 26.1,
+      "verb_rate": 31.5,
+      "adj_rate": 11.5,
+      "complex_rate": 50.2
+    }
+  }
+]

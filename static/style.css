@@ -1,0 +1,209 @@
+/* Дополнительные стили для анализатора текста */
+
+/* Анимации и переходы */
+.tab-button {
+    transition: all 0.3s ease;
+}
+
+.tab-button.active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tab-content {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}
+
+.tab-content.hidden {
+    opacity: 0;
+    transform: translateY(10px);
+    display: none !important;
+}
+
+/* Стили для метрик */
+.metric-item {
+    padding: 12px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.metric-item:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+/* Анимация прогресс-баров */
+.progress-bar {
+    transition: width 1s ease-in-out;
+}
+
+/* Стили для результата стиля */
+#style-result {
+    animation: slideInDown 0.6s ease-out;
+}
+
+@keyframes slideInDown {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Стили для лидерборда */
+.leaderboard-entry {
+    transition: background-color 0.3s ease;
+}
+
+.leaderboard-entry:hover {
+    background-color: #f8fafc;
+}
+
+/* Стили для модальных окон */
+.modal-backdrop {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Стили для загрузки */
+.loading {
+    position: relative;
+    color: transparent;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    left: 50%;
+    margin-left: -10px;
+    margin-top: -10px;
+    border-radius: 50%;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #3498db;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Отзывчивый дизайн */
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+    
+    .tab-buttons {
+        flex-direction: column;
+        space-y: 2;
+    }
+    
+    .tab-buttons .tab-button {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+    
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .table-container {
+        overflow-x: auto;
+    }
+    
+    table {
+        min-width: 600px;
+    }
+}
+
+/* Улучшения для доступности */
+.focus\:ring-2:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+/* Стили для предупреждений */
+.warning-text {
+    color: #d97706;
+    font-weight: 500;
+}
+
+.error-text {
+    color: #dc2626;
+    font-weight: 500;
+}
+
+.success-text {
+    color: #059669;
+    font-weight: 500;
+}
+
+/* Кастомные скроллбары */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Тёмная тема для будущего расширения */
+@media (prefers-color-scheme: dark) {
+    .dark-mode {
+        background-color: #1a1a1a;
+        color: #ffffff;
+    }
+    
+    .dark-mode .bg-white {
+        background-color: #2d2d2d;
+    }
+    
+    .dark-mode .text-gray-800 {
+        color: #ffffff;
+    }
+    
+    .dark-mode .text-gray-700 {
+        color: #d1d5db;
+    }
+}
